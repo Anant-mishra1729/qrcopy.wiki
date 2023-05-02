@@ -56,7 +56,7 @@ qrcopy -f hello.html -pf html5 -pe 1W -p # Upload hello.html with HTML5 syntax h
 
 
 ## With other commands
-#### Format : ```command | qrcopy -s```
+Format : **`command | qrcopy -s`**
 ```bash
 # Generating qrcode for output of cat command
 cat file | qrcopy -s 
