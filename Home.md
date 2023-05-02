@@ -1,5 +1,3 @@
-# Usage
-
 * ### Clipboard text
 ```bash
 qrcopy
