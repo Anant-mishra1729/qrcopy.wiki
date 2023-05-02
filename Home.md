@@ -17,18 +17,19 @@ qrcopy -f <FILE NAME>
 ```bash
 qrcopy -o "qrcode.png"
 ```
-> **Warning**
+
+> **Note**
 ```bash
 # When both file and input text are used .i.e
 qrcopy -i "Hello World" -f hello.txt
 # Input text will be shared with QR-Code
 ```
 
-> **Note**
+
+* ### Upload to pastebin
 
 To use Pastebin insert you **Pastebin API Key** in ```~/.config/qrcopy/qrcopy.json``` -> ```PASTEBIN_API_KEY```
 
-* ### Upload to pastebin
 #### For EXPIRY DATE vaild values are
 * N = Never
 * 10M = 10 Minutes
