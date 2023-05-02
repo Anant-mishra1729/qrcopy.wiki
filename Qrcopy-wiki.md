@@ -1,18 +1,18 @@
 ## Normal usage
-* ### Clipboard text
+* **Clipboard (copied text)**
 ```bash
 qrcopy
 ```
-* ### Input text
+* **For any input text**
 ```bash 
 qrcopy -i "Hello World"
 ```
-* ### Input file
+* **For any input file**
 ```bash
 qrcopy -f <FILE NAME>
 ```
 
-* ### Save QR as image
+* **Save generated QR as an image file**
 ```bash
 qrcopy -o "qrcode.png"
 ```
