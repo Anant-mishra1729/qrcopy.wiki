@@ -1,3 +1,4 @@
+## Normal usage
 * ### Clipboard text
 ```bash
 qrcopy
@@ -23,8 +24,7 @@ qrcopy -i "Hello World" -f hello.txt
 # Input text will be shared with QR-Code
 ```
 
-
-* ### Upload to pastebin
+## Upload to pastebin
 
 To use Pastebin insert you **Pastebin API Key** in ```~/.config/qrcopy/qrcopy.json``` -> ```PASTEBIN_API_KEY```
 
@@ -55,7 +55,7 @@ qrcopy -f hello.html -pf html5 -pe 1W -p # Upload hello.html with HTML5 syntax h
 ```
 
 
-* ### With other commands
+## With other commands
 #### Format : ```command | qrcopy -s```
 ```bash
 # Generating qrcode for output of cat command
