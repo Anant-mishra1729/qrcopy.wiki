@@ -46,11 +46,11 @@ To use Pastebin insert you **Pastebin API Key** in ```~/.config/qrcopy/qrcopy.js
 # Default format : text; Expiry : 1D
 qrcopy -p <FORMAT> <EXPIRY DATE>
 
-qrcopy -p # Clipboard text
-qrcopy -i "Hello World" -p # Input text
-qrcopy -f hello.txt -p # Input text file
-qrcopy -f hello.html -p # Input HTML file
+qrcopy -p # Uploading copied text to Pastebin
+qrcopy -i "Hello World" -p # Uploading input text to Pastebin
+qrcopy -f hello.txt -p # Uploading file to Pastebin
 
+## Uploading with parameters
 qrcopy -f hello.html -pf html5 -p # Upload hello.html with HTML5 syntax highlighting
 qrcopy -f hello.html -pf html5 -pe 1W -p # Upload hello.html with HTML5 syntax highlighting, expired in 1 week
 ```
